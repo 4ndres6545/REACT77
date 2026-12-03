@@ -1,0 +1,23 @@
+nav {
+    display: flex;
+    gap: 20px;
+    background-color: #ef0000;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.enlace {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.enlace:hover {
+    background-color: hsl(315, 100%, 88%);
+}
+
+.activo {
+    background-color: #ffd000;
+    font-weight: bold;
+}
